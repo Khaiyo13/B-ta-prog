@@ -21,5 +21,21 @@
 ["Flexion latérale", ["Haltère"], "flexion-lat-haltere"],
 ["Crunch oblique", ["Au sol"], "crunch-oblique"],
 ["Essuie-glace", ["Suspendu"], "essuie-glace-suspendu"],
-["Planche latérale", ["Appui genoux"], "planche-lat-genoux!"]
+["Planche latérale", ["Appui genoux"], "planche-lat-genoux!"],
+["Drapeau (human flag)", ["Groupé"], "drapeau-groupe!"],
+["Pallof press", ["Poulie"], "pallof-press"],
+["Marche chargée", ["D'un côté (suitcase carry)"], "suitcase-carry"],
+["Vacuum", ["Poids du corps"], "vacuum!"],
+["Bird dog", ["Poids du corps"], "bird-dog"],
+["Curl Zottman", ["Haltères"], "curl-zottman"],
+["Curl inversé", ["Barre droite"], "curl-inverse-barre"],
+["Curl poignets (wrist curl)", ["Barre"], "curl-poignets-barre"],
+["Extension poignets (reverse wrist curl)", ["Barre"], "extension-poignets-barre"],
+["Enroulement de barre (wrist roller)", ["Wrist roller"], "wrist-roller"],
+["Pronation / supination", ["Haltère"], "pronation-supination"],
+["Déviation radiale / cubitale", ["Haltère"], "deviation-radiale"],
+["Exercices de prise", ["Machine de préhension"], "machine-prehension!"],
+["Squat sans barre", ["Goblet · haltère"], "squat-goblet-haltere"],
+["Squat sumo", ["Barre"], "squat-sumo-barre"],
+["Hack squat", ["Machine"], "hack-squat-machine"]
 ]
