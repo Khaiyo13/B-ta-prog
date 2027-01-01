@@ -2,5 +2,20 @@
 ["Soulevé de terre jambes tendues", ["Barre"], "sdt-jt-barre"],
 ["Soulevé de terre sumo", ["Barre"], "sdt-sumo-barre"],
 ["Good morning", ["Barre"], "good-morning-barre"],
-["Leg curl allongé", ["Machine"], "legcurl-allonge"]
+["Leg curl allongé", ["Machine"], "legcurl-allonge"],
+["Nordic curl", ["Poids du corps"], "nordic-curl"],
+["Leg curl glissé", ["Deux jambes"], "legcurl-glisse"],
+["Glute ham raise (GHR)", ["Poids du corps"], "ghr"],
+["Leg curl sur ballon", ["Ballon de gym"], "legcurl-ballon"],
+["Leg curl glissé", ["Sliders ou serviette"], "legcurl-glisse"],
+["Sit-up", ["Au sol"], "sit-up"],
+["Relevé de jambes", ["Suspendu · genoux pliés"], "releve-jambes-suspendu"],
+["V-up", ["Poids du corps"], "v-up"],
+["Roulette (rollout)", ["Roue abdominale"], "roulette"],
+["Dragon flag", ["Poids du corps"], "dragon-flag"],
+["Hollow body", ["Maintien"], "hollow-body!"],
+["L-sit", ["Au sol ou parallettes"], "l-sit!"],
+["Dead bug", ["Poids du corps"], "dead-bug"],
+["Rotation du buste (russian twist)", ["Poids du corps"], "russian-twist"],
+["Woodchop (bûcheron)", ["Poulie haut → bas"], "woodchop-haut-bas"]
 ]
