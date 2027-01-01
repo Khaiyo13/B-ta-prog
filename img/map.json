@@ -17,5 +17,9 @@
 ["L-sit", ["Au sol ou parallettes"], "l-sit!"],
 ["Dead bug", ["Poids du corps"], "dead-bug"],
 ["Rotation du buste (russian twist)", ["Poids du corps"], "russian-twist"],
-["Woodchop (bûcheron)", ["Poulie haut → bas"], "woodchop-haut-bas"]
+["Woodchop (bûcheron)", ["Poulie haut → bas"], "woodchop-haut-bas"],
+["Flexion latérale", ["Haltère"], "flexion-lat-haltere"],
+["Crunch oblique", ["Au sol"], "crunch-oblique"],
+["Essuie-glace", ["Suspendu"], "essuie-glace-suspendu"],
+["Planche latérale", ["Appui genoux"], "planche-lat-genoux!"]
 ]
