@@ -75,5 +75,9 @@
 ["Relevé du tibial antérieur", ["Dos au mur"], "tibial-mur"],
 ["Flexion de la nuque", ["Charge"], "nuque-flexion"],
 ["Extension de la nuque", ["Charge"], "nuque-extension"],
-["Flexion latérale de la nuque", ["Charge"], "nuque-laterale"]
+["Flexion latérale de la nuque", ["Charge"], "nuque-laterale"],
+["Copenhagen plank", ["Pied en appui"], "copenhagen-plank-pied!"],
+["Copenhagen adduction", ["Pied en appui"], "copenhagen-adduction-pied"],
+["Arraché (snatch)", ["Barre"], "arrache-barre"],
+["Épaulé (clean)", ["Barre (squat clean)"], "epaule-barre"]
 ]
